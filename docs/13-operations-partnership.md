@@ -1,0 +1,2 @@
+# Operations & Partnership
+Lean roles: founder/product, editor, qualified reviewer, support/ops. Weekly feedback/support/content review/uptime/backups/metrics. Any family travel/Umrah business is a potential independent partner only after confirmation and licensing/operational checks. Begin with preparation checklist or referral—not bookings, money handling or implied endorsement. Written permission and transparent terms.
