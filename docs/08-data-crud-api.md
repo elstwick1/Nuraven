@@ -1,0 +1,2 @@
+# Data Model / CRUD / API
+Tables: users, plans, plan_items, learning_sessions, journal_entries, resources, bookmarks, content_reviews, audit_events. REST: GET /me; GET/POST plans; GET/PATCH/DELETE plans/:id; GET/POST plans/:id/items; PATCH/DELETE items/:id; GET/POST sessions; GET/POST journal; GET/PATCH/DELETE journal/:id; GET resources; POST/DELETE bookmarks; GET export; DELETE account. All private queries scope by authenticated user; never trust client owner IDs. Validate inputs, prepared statements, rate limits and standard response envelope.
