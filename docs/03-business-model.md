@@ -1,0 +1,2 @@
+# Business Model
+Revenue hypotheses: free starter checklist; low-price downloadable kit; reviewed course/cohort; membership only after repeat demand; educator licensing later. First candidate: Umrah preparation + learning companion kit. Validate with free landing page and small pilot. Rp0-first; no paid resources without approval. Metrics: qualified interest, activation, weekly return, conversion, complaints/refunds, review coverage and support load.
