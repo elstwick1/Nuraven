@@ -1,0 +1,2 @@
+# Name Clearance & Repository Status
+Nuraven is a working name only. Exact and similar spelling/sound/meaning must be searched in PDKI/WIPO and relevant classes/jurisdictions; consult trademark professional. Status: UNVERIFIED, legal clearance not passed. Repo https://github.com/elstwick1/nuraven confirmed public, default branch main, empty at inspection (size 0); docs are being added. Repo verification is not trademark clearance.
