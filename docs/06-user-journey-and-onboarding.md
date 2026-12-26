@@ -1,0 +1,2 @@
+# User Journey & Onboarding
+Awareness → sample kit → onboarding → first plan → first completed task → weekly habit → optional paid kit. Welcome, select intent, template/date, weekly availability, create starter plan, privacy/export/delete explanation. Reminders opt-in and configurable. Show reviewed/unreviewed states; credentials only if verified and consented.
