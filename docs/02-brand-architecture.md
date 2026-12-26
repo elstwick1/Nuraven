@@ -1,0 +1,2 @@
+# Brand Architecture
+Nuraven parent venture; Nuraven Companion initial digital product; Nuraven Learning Kits printable/digital tools; Nuraven Journeys future preparation content; Nuraven Studio future collaborations. Do not expand sub-brands before demand validation. Family travel business remains an independent potential partner, not assumed owned or endorsed.
