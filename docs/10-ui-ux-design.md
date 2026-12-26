@@ -1,0 +1,2 @@
+# UI/UX
+Quiet editorial utility, warm neutral base, deep ink, restrained green accent. Mobile nav: Home, Plans, Checklist, Library, Profile. Screens: landing, auth/guest, onboarding, dashboard, plan detail, checklist, private journal, reviewed library, profile privacy/export/delete, editor/reviewer console. Every screen supports loading/error/empty/success. Confirm destructive actions. Accessible contrast, focus, keyboard, semantic headings and large touch targets.
