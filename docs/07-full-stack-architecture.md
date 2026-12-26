@@ -1,0 +1,2 @@
+# Full-Stack Architecture
+React + TypeScript + Vite PWA; Cloudflare Pages + Workers; D1; Zod; Clerk Google sign-in optional while guest/static access remains. REST JSON /api/v1. Browser → Worker → auth → validation → role/ownership authorization → D1. Separate preview/production databases; secrets in platform store; manual deploy, no CI/CD requirement. Versioned migrations, backups, health endpoint and exportable data. No AI needed in MVP.
