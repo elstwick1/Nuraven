@@ -1,0 +1,2 @@
+# Security & Privacy
+Threats: takeover, IDOR, journal leak, exposed keys, content error, data loss. Controls: auth and roles server-side; deny-by-default record ownership; HTTPS, secure headers, validation, rate limits; secrets in platform store; no private text in logs/analytics; export/delete; backup/restore; reviewer/admin separation. Avoid passport, health, financial, location and biometric data. Qualified review of Indonesia privacy, consumer, electronic-system and licensing obligations before launch. Not legal advice.
