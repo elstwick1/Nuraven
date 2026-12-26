@@ -1,0 +1,2 @@
+# Brand Platform
+Nuraven is a working brand for a calm, thoughtful companion to structured learning, meaningful journeys and consistent habits. Promise: make the next meaningful step clearer and easier to sustain. Audience hypotheses: Muslim learners, individuals/families preparing for Umrah, and educators with verified credentials/consent. Voice: warm, precise, humble, non-preachy. Not a religious authority, fatwa engine, booking agency or substitute for qualified teachers/providers. Brand/legal clearance remains UNVERIFIED.
