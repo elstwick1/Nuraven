@@ -1,0 +1,2 @@
+# Product Strategy
+Venture → IP/content library → digital kit → PWA companion → optional educator/community products. MVP organizes learning/journey intentions through plan, checklist, progress, journal, reviewed resource links and export. Exclude bookings, visa advice, payments, AI religious verdicts, social feed, location tracking, biometrics and paid API dependencies. Validate with small prototype and feedback; demand is not yet proven.
