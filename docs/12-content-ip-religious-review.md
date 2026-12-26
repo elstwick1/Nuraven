@@ -1,0 +1,2 @@
+# Content, IP & Religious Review
+Status labels FACT/OBSERVATION/HYPOTHESIS/UNVERIFIED/BLOCKED/APPROVED. Draft → source → expertise/rights check → reviewer decision → versioned publish. Religious material must cite source/context and receive qualified review; distinguish reflection from formal guidance. No AI fatwa or promises of spiritual outcomes. Use person's name/likeness/story/credentials/family details only with explicit permission and rights agreement. Disputed content can be temporarily unpublished pending review.
