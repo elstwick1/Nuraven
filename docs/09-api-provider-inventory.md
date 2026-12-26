@@ -1,0 +1,2 @@
+# API & Provider Inventory
+MVP: Cloudflare Pages/Workers/D1, Clerk optional auth, Google Fonts optional, browser-native print/export. Email none at launch. Later optional maps link official sources; LLM BYOK/provider-neutral for nonreligious formatting only, never fatwa. Verify current pricing/limits/terms at build time; no paid dependencies or keys in frontend.
