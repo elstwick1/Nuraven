@@ -1,0 +1,2 @@
+# Risks, Roadmap & Gates
+Risks: brand conflict, religious error, privacy leak, scope creep, free-tier changes, weak demand, misuse of personal story. G0 brief/rights; G1 UX prototype; G2 frontend/API/D1/auth; G3 CRUD/library/export/delete; G4 security/accessibility/backup QA; G5 pilot; G6 launch after legal/content/privacy gates. Acceptance: own CRUD works; IDOR tests pass; export/delete; only reviewed resources public; no paid dependency; mobile states accessible; no production migration without backup and approval.
