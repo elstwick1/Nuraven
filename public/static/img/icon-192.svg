@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" role="img" aria-label="NURAVEN">
+  <rect width="192" height="192" rx="40" fill="#1f3d2b"/>
+  <path d="M96 32c28.5 0 51 24.6 51 55.2V150H45V87.2C45 56.6 67.5 32 96 32z" fill="#37684a"/>
+  <path d="M96 68c16.2 0 29.4 14.1 29.4 31.5V132H66.6V99.5C66.6 82.1 79.8 68 96 68z" fill="#f7f3ea"/>
+  <path d="M96 32v118" stroke="#c9a961" stroke-width="5" stroke-linecap="round"/>
+</svg>
