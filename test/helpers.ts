@@ -73,7 +73,7 @@ export async function callApp(
     },
     body: rest.body === undefined ? undefined : JSON.stringify(rest.body),
   })
-  return app.fetch(req, mergedEnv as Env, {} as ExecutionContext)
+  return app.fetch(req, mergedEnv as unknown as Env, {} as ExecutionContext)
 }
 
 /** Set a user's role directly (there is no public API for this by design). */
