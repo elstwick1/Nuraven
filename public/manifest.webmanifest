@@ -1,0 +1,27 @@
+{
+  "name": "NURAVEN — Faith, Knowledge & Meaningful Journeys",
+  "short_name": "NURAVEN",
+  "description": "Ruang belajar dan persiapan perjalanan yang tenang dan privat: rencana belajar, checklist perjalanan, progres, dan jurnal refleksi pribadi.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f7f3ea",
+  "theme_color": "#1f3d2b",
+  "lang": "id",
+  "categories": ["education", "lifestyle", "productivity"],
+  "icons": [
+    {
+      "src": "/static/img/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/static/img/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
