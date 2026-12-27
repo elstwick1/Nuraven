@@ -5,16 +5,14 @@
   "compatibility_flags": ["nodejs_compat"],
   "pages_build_output_dir": "./dist",
   // D1 database binding.
-  // Local development (`--local`) uses a local SQLite file with the placeholder
-  // database_id below; no remote Cloudflare database or API key is required.
-  // BYOK production deploy: run `npx wrangler d1 create nuraven-production`
-  // and replace the placeholder with the returned database_id.
-  // Hosted deploy provisions managed D1 automatically.
+  // Local development (`--local`) still uses a local SQLite file; the real
+  // database_id below is only used by remote commands (`--remote`).
+  // Provisioned for the owner's Cloudflare account (nuraven-production).
   "d1_databases": [
     {
       "binding": "DB",
       "database_name": "nuraven-production",
-      "database_id": "local-dev-placeholder"
+      "database_id": "45fa7cda-de00-480e-bbcb-007586e440a5"
     }
   ]
 }

@@ -71,13 +71,48 @@ install audit on a real device, production D1 behaviour, load/performance testin
   the system and must be judged by the operator.
 - Seed content is original general text; no religious content is published.
 
-## 6. Deployment status
-- **BLOCKED / NEEDS_APPROVAL.** Nothing was deployed. Two path options exist for this project:
-  (a) Genspark-managed hosted deploy, (b) the owner's own Cloudflare account via Wrangler (BYOK).
-  The owner must choose a path and approve production deployment.
-- Required before production: `wrangler.jsonc` `database_id` for the real D1 (BYOK path),
-  `ALLOW_REGISTRATION` / `BOOTSTRAP_FIRST_USER_ADMIN` decision, privacy/terms copy,
-  qualified content review, trademark clearance.
+## 6. Deployment status — **DEPLOYED (BYOK, owner Cloudflare account)**
+
+Owner selected the BYOK path (own Cloudflare account, API token entered in the Deploy panel)
+and approved the GitHub push + Cloudflare deploy.
+
+| Item | Value | Label |
+|---|---|---|
+| GitHub | https://github.com/elstwick1/Nuraven (`main`, commit `23a8c50` + this docs commit) | VERIFIED |
+| Cloudflare Pages project | `nuraven` (production branch `main`) | VERIFIED |
+| Production URL | https://nuraven.pages.dev | VERIFIED (smoke tested) |
+| Latest deployment URL | https://9f4ea1bd.nuraven.pages.dev | VERIFIED |
+| D1 database | `nuraven-production` — id `45fa7cda-de00-480e-bbcb-007586e440a5` | VERIFIED |
+| Remote migration | `0001_initial_schema.sql` applied (28 statements) | VERIFIED |
+| Seed import (remote) | 17 changes — 5 published general items, 2 draft religious_sensitive items (NOT published), 2 checklist templates | VERIFIED |
+| Page secret | `ENVIRONMENT_NAME=production` (set via `wrangler pages secret put`) | VERIFIED (`/api/health`) |
+| `ALLOW_REGISTRATION` / `BOOTSTRAP_FIRST_USER_ADMIN` | intentionally unset → public sign-up closed, no admin bootstrap | VERIFIED (register → 403) |
+
+### Live smoke tests (2026-12-27, `curl` against https://nuraven.pages.dev)
+| Check | Result |
+|---|---|
+| `GET /api/health` | 200 `{"ok":true,"service":"nuraven","environment":"production"}` PASS |
+| `GET /api/content` | 200, 5 items (5 published general items) PASS |
+| `GET /api/content/topics` | 200, journeys 2 / learning 1 / privacy 1 / reflection 1 PASS |
+| `GET /api/checklist-templates` | 200, 2 templates + items PASS |
+| `GET /api/content/umrah-preparation-overview` (draft, sensitive) | 404 — draft NOT leaked PASS |
+| `GET /` and `/knowledge` | 200 text/html (SPA shell) PASS |
+| `GET /static/css/app.css`, `/sw.js` | 200 PASS |
+| Security headers | CSP, X-Frame-Options DENY, nosniff, Referrer-Policy, Permissions-Policy, `Cache-Control: no-store` on API PASS |
+| `POST /api/auth/register` | 403 FORBIDDEN (sign-up closed) PASS |
+| `POST /api/feedback` with cross-site `Origin` | 403 FORBIDDEN (CSRF origin check) PASS |
+| Browser console on `/` | 0 console messages, correct page title PASS |
+
+NOT verified on the live deployment: authenticated E2E in a browser, PWA install on a real
+device, Lighthouse, screen reader, load testing, production D1 backup/restore drill.
+
+### Still required before a public launch (NOT blockers for the private deployed site)
+- Qualified human review for religious/sensitive content (currently unpublished drafts only).
+- Privacy/terms page finalization; `correction_contact` placeholder is `nuraven.invalid`.
+- `ALLOW_REGISTRATION` / `BOOTSTRAP_FIRST_USER_ADMIN` decision when the owner opens sign-up.
+- Brand/trademark clearance; custom domain (not purchased).
+- Rollback: Cloudflare Pages → Deployments → select previous deployment → "Rollback to this
+  deployment"; D1 schema changes require a Time Travel bookmark (`wrangler d1 time-travel`).
 
 ## 7. Cost statement
 Everything built runs on the Cloudflare free tier (Pages + D1). No paid service, domain,

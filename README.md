@@ -4,8 +4,11 @@ Private, mobile-first PWA for structured learning and journey preparation.
 Planning package v1 + consolidated master blueprint v2 remain the canon; this
 README now also documents the **implemented application (v0.1.0)**.
 
-Brand/legal clearance **UNVERIFIED**. Rp0-first; no paid API/credits or
-production changes were made. **No deployment has been performed.**
+Brand/legal clearance **UNVERIFIED**. Rp0-first; no paid API/credits were used.
+
+**Deployment (BYOK — owner's own Cloudflare account): LIVE.**
+https://nuraven.pages.dev — Cloudflare Pages project `nuraven`, D1 `nuraven-production`
+(see `docs/IMPLEMENTATION_STATUS.md` §6 for evidence and remaining gates).
 
 ## Start here (planning canon)
 - [Master Blueprint V2](docs/NURAVEN_MASTER_BLUEPRINT_V2.md)
@@ -79,12 +82,23 @@ Checks: `npm run typecheck`, `npm run lint`, `npm test` (58 tests), `npm run bui
 
 Copy `.env.example` → `.dev.vars` for local overrides (gitignored).
 
-## Deployment (manual, not executed)
-Cloudflare Pages with build `npm run build`, output `dist`, D1 binding `DB`
-(`nuraven-production`). See `docs/ROADMAP_RELEASE_DEPLOYMENT.md`.
-**Production deploy requires explicit owner approval** and (for sensitive content)
-qualified human review before publishing.
+## Deployment (BYOK — owner Cloudflare account)
+Cloudflare Pages project `nuraven`, production branch `main`, build `npm run build`,
+output `dist`, D1 binding `DB` → `nuraven-production`
+(`database_id` in `wrangler.jsonc`). Remote schema applied (`0001_initial_schema.sql`)
+and seed imported (5 general items + 2 checklist templates; no religious item published).
+
+```bash
+npm run build
+npx wrangler pages deploy dist --project-name nuraven --branch main
+```
+
+Production secrets (set via wrangler, never committed): `ENVIRONMENT_NAME=production`.
+`ALLOW_REGISTRATION` and `BOOTSTRAP_FIRST_USER_ADMIN` are intentionally unset (sign-up closed).
+See `docs/ROADMAP_RELEASE_DEPLOYMENT.md` for rollback and release gates.
 
 ## Status
-Application code: IMPLEMENTED + TESTED locally (58/58 tests). Not deployed.
-No production DB mutation, no paid service, no public launch.
+Application code: IMPLEMENTED + TESTED (58/58 tests, typecheck, lint, build).
+Deployment: LIVE on Cloudflare Pages via BYOK (owner's account) — see
+`docs/IMPLEMENTATION_STATUS.md`. Not a public launch: qualified religious content review,
+privacy/terms finalization and brand clearance remain pending.
